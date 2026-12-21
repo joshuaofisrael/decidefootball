@@ -34,7 +34,7 @@ def signup():
     return ('<section class="signup" aria-labelledby="su-h"><h2 id="su-h">The Decide Football briefing</h2><p>The biggest managerial decisions from across world football, by email. Free, and you can unsubscribe at any time.</p>'
      f'<form method="post" action="{SIGNUP_URL}"><label for="su-e" class="hp">Email address</label><input id="su-e" type="email" name="email" required placeholder="you@example.com" autocomplete="email"> <button type="submit">Sign up</button>'
      '<input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true"><p><label><input type="checkbox" name="consent" value="yes" required> Email me the Decide Football briefing. See our <a href="/privacy/">privacy policy</a>.</label></p></form></section>')
-FOOT='<footer><div class="wrap"><p><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/newsletter/">Newsletter</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/image-policy/">Image policy</a> · <a href="/feed.xml">RSS</a></p><p>© 2026 Decide Football</p></div></footer><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "9c4f710ff2a04acb99c29039ac218aea"}\'></script></body></html>'
+FOOT='<footer><div class="wrap"><p><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/guides/">Guides</a> · <a href="/newsletter/">Newsletter</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/image-policy/">Image policy</a> · <a href="/feed.xml">RSS</a></p><p>© 2026 Decide Football</p></div></footer><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "9c4f710ff2a04acb99c29039ac218aea"}\'></script></body></html>'
 def page(title,desc,path,body,extra="",og_img=None,art=False):
     nav="".join(f'<a href="/category/{k}/">{v}</a>' for k,v in CATS.items() if CN.get(k,0))
     img=f'<meta property="og:image" content="{D}{og_img}">' if og_img else ""
@@ -43,11 +43,11 @@ def page(title,desc,path,body,extra="",og_img=None,art=False):
      f'<title>{t}</title><meta name="description" content="{d}"><link rel="canonical" href="{D}{path}"><meta name="robots" content="max-image-preview:large">\n'
      f'<meta property="og:type" content="{"article" if art else "website"}"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{D}{path}"><meta property="og:site_name" content="Decide Football"><meta property="og:locale" content="en_GB">{img}<meta name="twitter:card" content="summary_large_image">\n'
      f'<script async src="https://www.googletagmanager.com/gtag/js?id=G-TNS68J7G3M"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag(\'js\',new Date());gtag(\'config\',\'G-TNS68J7G3M\');</script><link rel="icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/style.css"><link rel="alternate" type="application/rss+xml" title="Decide Football" href="/feed.xml">{extra}</head><body>\n'
-     f'<a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/">Decide Football</a><p class="tagline">{TAG}</p><nav aria-label="Sections"><a href="/">Latest</a>{nav}<a href="/tactics-glossary/">Glossary</a><a href="/leagues/">Leagues</a></nav></div></header>\n'
+     f'<a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/">Decide Football</a><p class="tagline">{TAG}</p><nav aria-label="Sections"><a href="/">Latest</a>{nav}<a href="/guides/">Guides</a><a href="/tactics-glossary/">Glossary</a><a href="/leagues/">Leagues</a></nav></div></header>\n'
      f'<main id="main" class="wrap">{body}</main>\n'+FOOT)
 def credit(img):
     if img and len(img)>2 and img[2]: return f'<figcaption class="src">{img[2]}</figcaption>'
-    return '<figcaption class="src">AI-generated image. <a href="/image-policy/">Image policy</a></figcaption>'
+    return '<figcaption class="src"><a href="/image-policy/">Source</a></figcaption>'
 def thumb(alt,img=None):
     inner=f'<img src="{img[0]}" alt="{html.escape(img[1])}" width="1280" height="720" loading="lazy" style="width:100%;height:auto;display:block">' if img else ""
     return f'<figure>{inner}{credit(img)}</figure>' if img else ""

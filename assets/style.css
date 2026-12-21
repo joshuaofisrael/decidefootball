@@ -143,3 +143,5 @@ table.terms th,table.terms td{border-bottom:1px solid #d0d7de;text-align:left;pa
 table.terms caption{text-align:left;font-size:.85rem;color:#555;margin-bottom:.4rem}
 .post svg.pitch,article svg.pitch{width:100%;max-width:280px;height:auto;display:block;background:#e7f2e4;border:1px solid #c5d4c0;border-radius:8px}
 h2[id],h3[id]{scroll-margin-top:.75rem}
+.hub-intro{margin:0 0 1.1rem;max-width:68ch}
+.hub-intro p{margin:.55rem 0}

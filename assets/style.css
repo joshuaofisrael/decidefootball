@@ -143,3 +143,31 @@ table.terms th,table.terms td{border-bottom:1px solid #d0d7de;text-align:left;pa
 table.terms caption{text-align:left;font-size:.85rem;color:#555;margin-bottom:.4rem}
 .post svg.pitch,article svg.pitch{width:100%;max-width:280px;height:auto;display:block;background:#e7f2e4;border:1px solid #c5d4c0;border-radius:8px}
 h2[id],h3[id]{scroll-margin-top:.75rem}
+.lab{max-width:1100px;margin:1rem auto;min-width:0}
+.lab p,.lab li{max-width:68ch}
+.lab-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.6rem 1rem;margin:1rem 0;padding:.9rem 1rem;background:#fff;border:1px solid #d0d7de;border-radius:8px;min-width:0}
+.lab-controls p{margin:0;max-width:none;min-width:0}
+.lab-controls label{display:block;font-size:.85rem;color:#555;margin-bottom:.2rem}
+.lab-controls select,.lab-controls button,.lab-apply{font:inherit;padding:.45rem .6rem;border:1px solid #c9d6e3;border-radius:6px;background:#fff;color:#0b1f3a;max-width:100%}
+.lab-controls select{width:100%}
+.lab-controls button,.lab-apply{cursor:pointer;background:#0b1f3a;color:#fff;border-color:#0b1f3a}
+.lab-actions{display:flex;flex-wrap:wrap;gap:.4rem;grid-column:1/-1}
+.lab-status{min-height:1.4em;color:#0b1f3a;font-size:.9rem}
+.lab-stage{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:1rem;align-items:start;min-width:0}
+.lab-pitch{width:100%;max-width:100%;height:auto;display:block;background:#dcead6;border:1px solid #c5d4c0;border-radius:8px;touch-action:none}
+.lab-copy{min-width:0}
+.lab-counter{cursor:grab}
+.lab-our circle{fill:#0b1f3a;stroke:#fff;stroke-width:.45}
+.lab-opp circle{fill:#9a3412;stroke:#fff;stroke-width:.45}
+.lab-counter text{fill:#fff;font-family:system-ui,sans-serif;pointer-events:none}
+.lab-counter.is-selected circle{stroke:#f5c518;stroke-width:.9}
+.lab-arrow{stroke:#1a7f37;stroke-width:.7;stroke-dasharray:1.6 1.1;pointer-events:none}
+.lab-opt{margin:0 0 .8rem;padding:.75rem .85rem;background:#fff;border:1px solid #d0d7de;border-radius:8px}
+.lab-opt.is-on{border-color:#1a7f37}
+.lab-opt h3{font-size:1rem;margin:.1rem 0 .4rem}
+.lab-opt p{margin:.35rem 0}
+.lab-pr{font-size:.88rem}
+.principles{padding-left:1.2rem}
+.ns-match{margin:1rem 0;padding:.8rem .9rem;background:#fff;border:1px solid #d0d7de;border-radius:8px}
+.ns-match h3{margin:.1rem 0 .4rem;font-size:1.02rem}
+@media (max-width:800px){.lab-stage{grid-template-columns:minmax(0,1fr)}.lab-pitch{max-width:100%;margin:0 auto}.lab-controls{grid-template-columns:minmax(0,1fr)}}

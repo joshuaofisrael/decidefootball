@@ -7,10 +7,12 @@
 - [Tactics glossary](https://decidefootball.com/tactics-glossary/): citable definitions of the low block, mid block, high press, counter-press, double pivot, single pivot, box midfield, inverted full-back and false nine. CSV at https://decidefootball.com/tactics-glossary/football-tactics.csv
 - [What is a false nine?](https://decidefootball.com/news/what-is-a-false-nine/)
 - [What is a double pivot?](https://decidefootball.com/news/double-pivot-explained/)
+- [Formation matchups lab](https://decidefootball.com/tactics-lab/formation-matchups/): interactive board for six formations and four match situations, with published tactical principles and a non-JavaScript explanation.
 
 ## Hubs
 
 - https://decidefootball.com/
 - https://decidefootball.com/category/tactics/
+- https://decidefootball.com/tactics-lab/formation-matchups/
 - https://decidefootball.com/leagues/
 - https://decidefootball.com/editorial-policy/

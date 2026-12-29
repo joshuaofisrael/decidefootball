@@ -82,6 +82,7 @@ nav a {
     border-radius: 4px;
     margin-right: 0.5rem;
 }
+.post a.tag,.page a.tag{color:#fff;text-decoration:none}
 
 .post {
     max-width: 70ch;

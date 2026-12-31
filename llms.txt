@@ -1,16 +1,37 @@
 # Decide Football
 
-> Managers' and head coaches' decisions in association football. Football means the world game, not American football.
+> Football rules lookup: one page per IFAB Law of the Game and each major competition format. Football means the world game, not American football.
+
+## Laws
+
+- [What Is the Field of Play? Law 1 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-1-the-field-of-play-explained/)
+- [What Must a Match Ball Be? Law 2 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-2-the-ball-explained/)
+- [How Many Players Are on a Team? Law 3 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-3-the-players-explained/)
+- [How many substitutes can a manager make? Law 3 and the five-substitute limit](https://decidefootball.com/news/how-many-substitutes-can-a-manager-make/)
+- [What Kit Must a Player Wear? Law 4 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-4-the-players-equipment-explained/)
+- [What Powers Does the Referee Have? Law 5 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-5-the-referee-explained/)
+- [Who Are the Other Match Officials? Law 6 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-6-the-other-match-officials-explained/)
+- [How Long Is a Football Match? Law 7 of the Laws of the Game 2026/27](https://decidefootball.com/news/ifab-law-7-the-duration-of-the-match-explained/)
+- Full hub: https://decidefootball.com/laws/
+
+## Formats
+
+- [How the UEFA Champions League Format Works](https://decidefootball.com/news/uefa-champions-league-format-explained/)
+- [How the UEFA Europa League Format Works](https://decidefootball.com/news/uefa-europa-league-format-explained/)
+- [How the UEFA Conference League Format Works](https://decidefootball.com/news/uefa-conference-league-format-explained/)
+- [How the Premier League Format Works](https://decidefootball.com/news/premier-league-format-explained/)
+- [How the FIFA World Cup 2026 Format Works](https://decidefootball.com/news/fifa-world-cup-format-explained/)
+- Full hub: https://decidefootball.com/formats/
 
 ## Reference
 
-- [Tactics glossary](https://decidefootball.com/tactics-glossary/): citable definitions of the low block, mid block, high press, counter-press, double pivot, single pivot, box midfield, inverted full-back and false nine. CSV at https://decidefootball.com/tactics-glossary/football-tactics.csv
+- [Tactics glossary](https://decidefootball.com/tactics-glossary/)
 - [What is a false nine?](https://decidefootball.com/news/what-is-a-false-nine/)
 - [What is a double pivot?](https://decidefootball.com/news/double-pivot-explained/)
 
 ## Hubs
 
 - https://decidefootball.com/
-- https://decidefootball.com/category/tactics/
-- https://decidefootball.com/leagues/
+- https://decidefootball.com/laws/
+- https://decidefootball.com/formats/
 - https://decidefootball.com/editorial-policy/

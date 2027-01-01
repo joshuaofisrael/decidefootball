@@ -1,0 +1,9 @@
+.correction{border-left:3px solid #9a6700;background:#fff8c5;padding:.75rem 1rem;margin:1rem 0}
+#df-consent{position:fixed;inset:auto 0 0 0;z-index:1000;background:#0b1f3a;color:#fff;padding:1rem;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+#df-consent .df-consent-inner{max-width:960px;margin:0 auto}
+#df-consent p{margin:.2rem 0 .75rem;font-size:.92rem;line-height:1.4;color:#e7ecf1}
+#df-consent .df-consent-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+#df-consent button{min-width:7.5rem;padding:.55rem 1rem;border-radius:6px;border:1px solid #fff;font-weight:700;cursor:pointer;font-size:.95rem}
+#df-consent-accept{background:#fff;color:#0b1f3a}
+#df-consent-reject{background:transparent;color:#fff}
+#df-cookie-settings{background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;padding:.35rem .5rem;font:inherit;min-height:24px;min-width:24px;display:inline-block}

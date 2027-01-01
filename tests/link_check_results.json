@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://policies.google.com/technologies/partner-sites",
+    "status": 200,
+    "final": "https://policies.google.com/technologies/partner-sites"
+  },
+  {
+    "url": "https://tools.google.com/dlpage/gaoptout",
+    "status": 200,
+    "final": "https://tools.google.com/dlpage/gaoptout"
+  },
+  {
+    "url": "https://www.chelseafc.com/en/news/article/alonso-on-ezenwata-trust-and-joao-pedro-caution",
+    "status": 200,
+    "final": "https://www.chelseafc.com/en/news/article/alonso-on-ezenwata-trust-and-joao-pedro-caution"
+  },
+  {
+    "url": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea",
+    "status": 200,
+    "final": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea"
+  },
+  {
+    "url": "https://www.manutd.com/en/news",
+    "status": 403,
+    "final": "https://www.manutd.com/en/news",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins",
+    "status": 200,
+    "final": "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins"
+  },
+  {
+    "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/amads-future-becomes-clear-as-poch-confirms-man-utd-xi-for-sunderland-clash_612123.html",
+    "status": 200,
+    "final": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/amads-future-becomes-clear-as-poch-confirms-man-utd-xi-for-sunderland-clash_612123.html"
+  },
+  {
+    "url": "https://x.com/ChelseaFC/status/2138350909902262567",
+    "status": 200,
+    "final": "https://x.com/ChelseaFC/status/2138350909902262567"
+  },
+  {
+    "url": "https://x.com/ChrisWheelerDM/status/2138338474151538750",
+    "status": 200,
+    "final": "https://x.com/ChrisWheelerDM/status/2138338474151538750"
+  }
+]

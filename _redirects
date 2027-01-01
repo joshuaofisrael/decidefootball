@@ -1,0 +1,11 @@
+# Legacy fantasy / NFL-style paths: keep URLs from soft-404ing to the homepage.
+# Cloudflare Pages: explicit 404 responses for withdrawn product surfaces.
+/fantasy /404.html 404
+/fantasy/ /404.html 404
+/fantasy/* /404.html 404
+/fpl /404.html 404
+/fpl/ /404.html 404
+/fpl/* /404.html 404
+/dfs /404.html 404
+/dfs/ /404.html 404
+/dfs/* /404.html 404

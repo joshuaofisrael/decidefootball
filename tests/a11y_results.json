@@ -1,0 +1,40 @@
+[
+  {
+    "path": "/",
+    "violations": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "help": "Links must be distinguishable without relying on color",
+        "nodes": 58
+      }
+    ],
+    "passes": 29,
+    "incomplete": 1
+  },
+  {
+    "path": "/news/mauricio-pochettino-starts-andrey-santos-manchester-united-sunderland-premier-league/",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 1
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 2
+      }
+    ],
+    "passes": 29,
+    "incomplete": 1
+  },
+  {
+    "path": "/privacy/",
+    "violations": [],
+    "passes": 22,
+    "incomplete": 1
+  }
+]

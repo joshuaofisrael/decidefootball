@@ -1,0 +1,256 @@
+{
+  "note": "Real geo-IP cannot be simulated; EEA-like run uses de-DE / Europe/Berlin locale only.",
+  "local": {
+    "us": {
+      "locale": "en-US",
+      "timezone": "America/New_York",
+      "headers": {},
+      "gpc_navigator": false,
+      "steps": [
+        {
+          "label": "before_interaction",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {},
+          "banner_visible": true,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_reject",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_open_settings",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": true,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_withdraw_reject",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_accept",
+          "tracking_requests": [
+            "https://www.googletagmanager.com/gtag/js?id=G-TNS68J7G3M",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://www.google-analytics.com/g/collect?v=2&tid=G-TNS68J7G3M&gtm=45je6cg1v9283854517za208zd9283854517xf1&_p=1798771115449&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&cid=2084141684.1798771116&frm=0&ngs=1&pscdl=denied&rcb=5&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~125040403~125040411&dl=http%3A%2F%2F127.0.0.1%3A8765%2F&sid=1798771115&sct=1&seg=0&dt=Decide%20Football%20%E2%80%93%20the%20decisions%20behind%20world%20football&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=1268"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_TNS68J7G3M",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "df_consent_v1": "accepted"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        }
+      ]
+    },
+    "eea_like": {
+      "locale": "de-DE",
+      "timezone": "Europe/Berlin",
+      "headers": {},
+      "gpc_navigator": false,
+      "steps": [
+        {
+          "label": "before_interaction",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {},
+          "banner_visible": true,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_reject",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_open_settings",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": true,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_withdraw_reject",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_accept",
+          "tracking_requests": [
+            "https://www.googletagmanager.com/gtag/js?id=G-TNS68J7G3M",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://www.google-analytics.com/g/collect?v=2&tid=G-TNS68J7G3M&gtm=45je6cg1v9283854517za208zd9283854517xf1&_p=1798771120532&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&cid=2098288760.1798771121&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115616986~115938465~115938468~119404697~120213116~120385423~125040403~125040411&dl=http%3A%2F%2F127.0.0.1%3A8765%2F&sid=1798771120&sct=1&seg=0&dt=Decide%20Football%20%E2%80%93%20the%20decisions%20behind%20world%20football&_tu=AAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=1249"
+          ],
+          "cookies": [
+            {
+              "name": "_ga_TNS68J7G3M",
+              "domain": "127.0.0.1"
+            },
+            {
+              "name": "_ga",
+              "domain": "127.0.0.1"
+            }
+          ],
+          "localStorage": {
+            "df_consent_v1": "accepted"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        }
+      ]
+    },
+    "gpc": {
+      "locale": "en-US",
+      "timezone": "America/New_York",
+      "headers": {
+        "Sec-GPC": "1"
+      },
+      "gpc_navigator": true,
+      "steps": [
+        {
+          "label": "before_interaction",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_reject",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        },
+        {
+          "label": "after_accept_attempt_under_gpc",
+          "tracking_requests": [],
+          "cookies": [],
+          "localStorage": {
+            "df_consent_v1": "rejected"
+          },
+          "banner_visible": false,
+          "accept_reject_equal": true,
+          "cookie_settings_present": true
+        }
+      ]
+    }
+  },
+  "live_baseline": {
+    "label": "live_first_load_no_interaction",
+    "tracking_requests": [
+      "https://www.googletagmanager.com/gtag/js?id=G-TNS68J7G3M",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-TNS68J7G3M&gtm=45je6ch0h2v9283854517za208zd9283854517xf1&_p=1798771126507&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1126417741.1798771127&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124411063~125040403~125040411&sid=1798771126&sct=1&seg=0&dl=https%3A%2F%2Fdecidefootball.com%2F&dt=Decide%20Football%20%E2%80%93%20the%20decisions%20behind%20world%20football&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=273",
+      "https://cloudflareinsights.com/cdn-cgi/rum"
+    ],
+    "cookies": [
+      {
+        "name": "_ga_TNS68J7G3M",
+        "domain": ".decidefootball.com"
+      },
+      {
+        "name": "_ga",
+        "domain": ".decidefootball.com"
+      }
+    ],
+    "localStorage": {},
+    "banner_visible": false,
+    "accept_reject_equal": false,
+    "cookie_settings_present": false,
+    "has_local_consent_ui": false,
+    "nonessential_on_first_load": [
+      "https://www.googletagmanager.com/gtag/js?id=G-TNS68J7G3M",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-TNS68J7G3M&gtm=45je6ch0h2v9283854517za208zd9283854517xf1&_p=1798771126507&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1126417741.1798771127&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124411063~125040403~125040411&sid=1798771126&sct=1&seg=0&dl=https%3A%2F%2Fdecidefootball.com%2F&dt=Decide%20Football%20%E2%80%93%20the%20decisions%20behind%20world%20football&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=273"
+    ]
+  },
+  "gpc_note": "Sec-GPC request header is not readable from first-party JS on this static host; the gate honors navigator.globalPrivacyControl (injected in the GPC test). Real geo-IP cannot be simulated.",
+  "summary": {
+    "us": {
+      "tracking_before_accept": [],
+      "tracking_after_reject_cumulative": [],
+      "tracking_after_gpc_accept_attempt": null,
+      "pass_before": true,
+      "pass_reject": true,
+      "pass_gpc_blocks_accept": true
+    },
+    "eea_like": {
+      "tracking_before_accept": [],
+      "tracking_after_reject_cumulative": [],
+      "tracking_after_gpc_accept_attempt": null,
+      "pass_before": true,
+      "pass_reject": true,
+      "pass_gpc_blocks_accept": true
+    },
+    "gpc": {
+      "tracking_before_accept": [],
+      "tracking_after_reject_cumulative": [],
+      "tracking_after_gpc_accept_attempt": [],
+      "pass_before": true,
+      "pass_reject": true,
+      "pass_gpc_blocks_accept": true
+    }
+  }
+}
